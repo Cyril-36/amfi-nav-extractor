@@ -1,0 +1,91 @@
+# AMFI NAV Extractor - Git Ignore Rules
+
+# Log files
+*.log
+logs/
+extraction.log
+
+# Generated output files (user data)
+*.tsv
+*.json
+*.csv
+amfi_nav_data.*
+nav_data.*
+schemes.*
+mutual_funds.*
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+temp/
+.tmp/
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux temporary files
+*~
+
+# Editor backup files
+*.bak
+*.swp
+*.swo
+*~
+.#*
+#*#
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+
+# Test output
+test_output/
+test_results/
+sample_downloads/
+
+# Downloaded source files (cache)
+NAVAll.txt
+navall.txt
+*.downloaded
+
+# Compressed files (if any)
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+
+# Runtime files
+*.pid
+nohup.out
+
+# Local configuration
+.env
+.env.local
+config.local
+
+# Generated documentation
+docs/_build/
+site/
+
+# Cache directories
+.cache/
+__pycache__/
+
+# Coverage reports
+coverage/
+*.cover
+.coverage
+
+# Keep example files but ignore dynamic output
+!examples/sample_output.tsv
+!examples/sample_output.json
